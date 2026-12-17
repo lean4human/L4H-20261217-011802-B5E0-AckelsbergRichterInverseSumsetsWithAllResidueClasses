@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011802-B5E0-AckelsbergRichterInverseSumsetsWithAllResidueClasses",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a68a1fc4d7bb9e3cb4e21a485985ed72d974e1ad240db29fd2b6739440b9f871",
+      "source": {
+        "revision": "6dc4bd7a09177cbfae62cd97f69a7d5fb1078379",
+        "path": "README.md",
+        "sha256": "6ba988ebeec9ce0069eee071796e84366f20e5d558c4c0029a5f67e15e06745b",
+        "authors": [
+          "Ethan Ackelsberg",
+          "Florian K. Richter"
+        ],
+        "locator": "arXiv:2604.12864v1, Theorem 1.4 (Inverse theorem for sumsets in the integers), printed page 5, including alternatives (1) and (2).",
+        "prior_credit": "Ackelsberg and Richter prove Theorem 1.4. The unrestricted question was posed by Erdős and Graham on page 51 of their 1980 monograph and is listed as Erdős Problems 335."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a positive integer $h$. Set $H=h\\mathbb{N}_{>0}$. There are $A_0,B_0\\subseteq H$, $B_1\\subseteq\\mathbb{N}_{>0}\\setminus H$, and $a_0,b_0\\in\\{0,\\ldots,h-1\\}$ with\n$$A=A_0-a_0,\\qquad B=(B_0\\cup B_1)-b_0.$$\nAt least one of the following holds.\n\n1. The complement of $B_1$ in $\\mathbb{N}_{>0}\\setminus H$ has natural density zero. There are an irrational $\\theta\\in\\mathbb R$ and closed arcs $I,J$ in $\\mathbb T=\\mathbb R/\\mathbb Z$. For $\\phi:H\\to\\mathbb T$ given by $\\phi(n)=n\\theta\\bmod 1$,\n   $$A_0\\subseteq\\phi^{-1}(I),\\qquad B_0\\subseteq\\phi^{-1}(J),$$\n   $$d\\bigl(\\phi^{-1}(I)\\setminus A_0\\bigr)=d\\bigl(\\phi^{-1}(J)\\setminus B_0\\bigr)=0.$$\n2. Along the given sequence $\\mathbf N$,\n   $$d_{\\mathbf N}\\bigl((\\mathbb{N}_{>0}\\setminus H)\\setminus B_1\\bigr)=d_{\\mathbf N}(B_0)=0,$$\n   and for every $t\\in H$,\n   $$d_{\\mathbf N}\\bigl(A\\triangle(A-t)\\bigr)=d_{\\mathbf N}\\bigl(B\\triangle(B-t)\\bigr)=0.$$\n   Here $\\triangle$ denotes symmetric difference.",
+          "title": "Ackelsberg–Richter inverse sumset theorem with one set meeting every residue class",
+          "value": "Formalizing the theorem fixes the hypotheses under which exact equality implies structure, and records which zero-density conclusions use the full natural density and which use the given sequence."
+        },
+        "zh": {
+          "statement": "存在正整数 $h$。记 $H=h\\mathbb{N}_{>0}$。存在 $A_0,B_0\\subseteq H$、$B_1\\subseteq\\mathbb{N}_{>0}\\setminus H$ 和 $a_0,b_0\\in\\{0,\\ldots,h-1\\}$，使得\n$$A=A_0-a_0,\\qquad B=(B_0\\cup B_1)-b_0.$$\n下列两种情形至少成立一种。\n\n1. $B_1$ 在 $\\mathbb{N}_{>0}\\setminus H$ 中的补集具有零自然密度。存在无理数 $\\theta\\in\\mathbb R$ 和圆群 $\\mathbb T=\\mathbb R/\\mathbb Z$ 中的闭弧 $I,J$。对映射 $\\phi:H\\to\\mathbb T$，$\\phi(n)=n\\theta\\bmod 1$，有\n   $$A_0\\subseteq\\phi^{-1}(I),\\qquad B_0\\subseteq\\phi^{-1}(J),$$\n   $$d\\bigl(\\phi^{-1}(I)\\setminus A_0\\bigr)=d\\bigl(\\phi^{-1}(J)\\setminus B_0\\bigr)=0.$$\n2. 沿给定序列 $\\mathbf N$，\n   $$d_{\\mathbf N}\\bigl((\\mathbb{N}_{>0}\\setminus H)\\setminus B_1\\bigr)=d_{\\mathbf N}(B_0)=0,$$\n   且对每个 $t\\in H$，\n   $$d_{\\mathbf N}\\bigl(A\\triangle(A-t)\\bigr)=d_{\\mathbf N}\\bigl(B\\triangle(B-t)\\bigr)=0.$$\n   其中 $\\triangle$ 表示对称差。",
+          "title": "一个集合遍及所有剩余类时的 Ackelsberg–Richter 和集逆定理",
+          "value": "形式化可以精确记录等号迫使集合具有特定结构的条件，并明确哪些零密度结论取完整自然密度，哪些沿给定序列取极限。"
+        }
+      }
+    }
+  }
 }
